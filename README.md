@@ -1,2 +1,2 @@
-# HTML-potfolio
-Portfolio for My Web Dev
+# HTML Portfolio
+Contribution by Deepanshi Ruhil
